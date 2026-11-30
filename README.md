@@ -22,7 +22,7 @@
 
 ### - **Dive Jump:** Jump after dashing to gain a small boost of speed and regain air control.
 
-❤ *Then crouch airborne to land into a slide and preserve your momentum!* ❤ (*works when diving out of golf carts*)
+❤ *Then crouch airborne to land into a slide and preserve your momentum! (works when diving out of golf carts)* ❤ 
 
 ![example movement clip](https://i.imgur.com/mV6Zqt7.gif)
 
@@ -56,7 +56,12 @@ The first two bars refill at one bar every 6.5 seconds by default. Jumping out o
 
 The gold third bar starts empty. Each knockout that earns you a speed boost fills half of it. If it's full, the reward goes to your regular bars. Moves spend regular stamina first. You keep earned gold stamina through respawns in the same session.
 
+**NEW / testing:** A third stamina bar that can only be filled up through knockouts. If full, the bonus stamina goes to your normal stamina bar if there's room for it. Each knockout gives half a bar.
+
 ## Settings
+
+### **WARNING:** Each update of SourceGolf overwrites these settings because they often come with small balance changes. If you wish to preserve your custom settings, please them back them up.
+
 
 Launch the game once, then close it. In r2modman, open **Config editor** and select `golfmods.sourcegolf.cfg` to almost any setting involved in the mod.
 
