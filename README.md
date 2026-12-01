@@ -50,6 +50,10 @@
 
 ![evidence](https://i.imgur.com/RyY2fWW.gif)
 
+### - **T-Bagging is now possible!**
+
+![tbag clip](https://i.imgur.com/dAzBAXj.gif)
+
 ## Stamina
 
 The first two bars refill at one bar every 6.5 seconds by default. Jumping out of a slide, dive, or weapon launch costs one bar. So does a double jump. Regular jumps and dives are free. Down Dashing costs half a bar.
@@ -65,6 +69,22 @@ Launch the game once, then close it. In r2modman, open **Config editor** and sel
 ## Extras
 
 - **Free look.** Hold **X** to look around and release to recenter. You can change the button in **Settings → Controls**.
+
+
+## Installation
+
+**With r2modman**
+
+1. Open r2modman, select **Super Battle Golf**, and choose a profile.
+2. Under **Online**, install **SourceGolf** by **discjenny**. r2modman installs BepInEx automatically.
+3. Click **Start modded**.
+
+**Manual installation (Windows)**
+
+1. Close the game. In Steam, right-click **Super Battle Golf** → **Manage** → **Browse local files**.
+2. If BepInEx is new to this install, [download BepInExPack](https://thunderstore.io/c/super-battle-golf/p/BepInEx/BepInExPack/) and unzip it. Copy the **contents** of the inner `BepInExPack` folder into the game folder. `winhttp.dll` should sit beside `Super Battle Golf.exe`.
+3. Download `SourceGolf-<version>.zip` from [Releases](https://github.com/discjenny/SourceGolf/releases). Copy `BepInEx/plugins/SourceGolf.dll` from the ZIP into the game's `BepInEx/plugins` folder, replacing the old DLL if prompted.
+4. Launch the game from Steam.
 
 ## Bug reports
 
