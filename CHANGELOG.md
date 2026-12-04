@@ -2,7 +2,7 @@
 
 ### **- Balance Changes**
 
-- Nerfed diving into a slide resulting in 12m/s sliding speed. It now results in 8/ms to discourage dive spamming.
+- Nerfed diving into a slide resulting in 12m/s sliding speed. It now results in 8m/s to discourage dive spamming.
 - Reward from dive-jumping reduced from 15.5m/s to 14m/s if starting at 8m/s.
 - Capped Rocket Driver / Hunter's Rifle jump-cancel exit velocity to 35m/s (configurable) 
 - Breaking a stun with spring boots no longer lets you keep your blue shield. Gold shield is kept.
