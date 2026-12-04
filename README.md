@@ -2,6 +2,8 @@
 
 - This mod aims to bring the fun of Valve's Source Engine movement to Super Battle Golf!
 
+If you're looking for people to play this with, feel free to join the [Discord Server!](https://discord.gg/k9zMU7masu)
+
 ![gameplay vid](https://i.imgur.com/TS1HXSC.gif)
 
 *❤ All clients must have the host's version of the mod or they will be kicked after 60 seconds. An optional chat message can be enabled to alert people without the mod. ❤*
@@ -32,7 +34,20 @@
 
 ### - **Down Dash:** Double tap crouch mid air to quickly dash downwards (costs half a stamina bar)
 
-![down dash example](https://i.imgur.com/TWftSqz.gif)
+![down dash example](https://i.imgur.com/etxURE4.gif)
+
+### - **Spring Boots Recovery:** Spring boots can be used to break stuns, activating them immediately. This is on C by default but can be rebinded to another key.
+
+![stunbreak](https://i.imgur.com/jLWeZnQ.gif)
+
+# Stamina
+
+The first two bars refill at one bar every 6.5 seconds by default. Jumping out of a slide, dive, or weapon launch costs one bar. So does a double jump. Regular jumps and dives are free. Down Dashing costs half a bar.
+
+A third gold stamina bar can be filled by knocking out other players (half a bar) or getting 35m+ chip ins (full bar). If your gold bar is full, it gives you regular stamina if you have room for it.
+
+![chip in golf example](https://i.imgur.com/TdFpeYb.gif)
+
 
 # ❤ Free Tips ❤
 
@@ -48,17 +63,17 @@
 
 ### - **Rocket Driver jump:** You can 'dive jump' out of Rocket Drive and Hunter's Rifle, or any time the speedometer is green
 
-![evidence](https://i.imgur.com/RyY2fWW.gif)
+![evidence](https://i.imgur.com/ZCSUWvg.gif)
+
+### - **Use your movement to more easily grab items / block people after you know you've finished!**
+
+![quick item grab](https://i.imgur.com/lay7Mo1.gif)
+
+![deny martydom](https://i.imgur.com/eAQXbl3.gif)
 
 ### - **T-Bagging is now possible!**
 
 ![tbag clip](https://i.imgur.com/dAzBAXj.gif)
-
-## Stamina
-
-The first two bars refill at one bar every 6.5 seconds by default. Jumping out of a slide, dive, or weapon launch costs one bar. So does a double jump. Regular jumps and dives are free. Down Dashing costs half a bar.
-
-**NEW / testing:** A third stamina bar that can only be filled up through knockouts. If full, the bonus stamina goes to your normal stamina bar if there's room for it. Each knockout gives half a bar.
 
 ## Settings
 

@@ -1,3 +1,19 @@
+# v1.3.2
+
+### **- Balance Changes**
+
+- Nerfed diving into a slide resulting in 12m/s sliding speed. It now results in 8/ms to discourage dive spamming.
+- Reward from dive-jumping reduced from 15.5m/s to 14m/s if starting at 8m/s.
+- Capped Rocket Driver / Hunter's Rifle jump-cancel exit velocity to 35m/s (configurable) 
+- Breaking a stun with spring boots no longer lets you keep your blue shield. Gold shield is kept.
+- Being Frozen now pauses Stamina regeneration.
+
+### **- Bug Fixes**
+
+- Fixed a bug that caused players to appear to be looking in the wrong direction when aiming the Dueling Pistol.
+- Fixed a bug that could leave your player model below your hitbox after diving while crouched.
+- Fixed a bug that prevented you from moving freely when activating Golf Cart, Coffee, Electromagnet, Smoke Bomb, Air Horn, Spring Boots, Flash Camera, and Jumbo Burger.
+
 # v1.3.1 
 
 ### **- Spring Boots**
