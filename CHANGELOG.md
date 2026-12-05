@@ -7,6 +7,7 @@
 - Capped Rocket Driver / Hunter's Rifle jump-cancel exit velocity to 35m/s (configurable) 
 - Breaking a stun with spring boots no longer lets you keep your blue shield. Gold shield is kept.
 - Being Frozen now pauses Stamina regeneration.
+- Entering a Golf Cart now resets double jump and other things you can only do once per ground touch.
 
 ### **- Bug Fixes**
 
