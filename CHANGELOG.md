@@ -1,3 +1,7 @@
+# v1.4.0
+
+### **Updated for Magma Kingdom**
+
 # v1.3.2
 
 ### **- Balance Changes**
