@@ -1,6 +1,6 @@
 {
   "name": "SourceGolf",
-  "version_number": "1.4.0",
+  "version_number": "1.4.1",
   "website_url": "https://github.com/discjenny/SourceGolf",
   "description": "Bring the fun of Valve's Source Engine movement to Super Battle Golf! Air strafing, sliding, double jump, and more!",
   "dependencies": ["BepInEx-BepInExPack-5.4.2305"]

@@ -1,3 +1,7 @@
+# v1.4.1
+
+### **Fixed a visual bug that caused players to appear to partially under the map sometimes when landing into a slide** (Magma Kingdom changed how diving collision boxes work which caused this bug) 
+
 # v1.4.0
 
 ### **Updated for Magma Kingdom**
